@@ -36,17 +36,7 @@ The Fama-French Three-Factor Model extends CAPM by introducing two additional ex
 The regression becomes
 
 $$
-R_i-R_f
-=
-\alpha
-+
-\beta_M(Mkt-RF)
-+
-\beta_S(SMB)
-+
-\beta_H(HML)
-+
-\varepsilon
+R_i-R_f = \alpha + \beta_M(Mkt-RF) + \beta_S(SMB) + \beta_H(HML) + \varepsilon
 $$
 
 where
@@ -92,25 +82,19 @@ From a statistical perspective, CAPM is a **single-variable linear regression**,
 Let
 
 $$
-X_{CAPM}
-=
-[Mkt-RF]
+X_{CAPM} = [Mkt-RF]
 $$
 
 while
 
 $$
-X_{FF3}
-=
-[Mkt-RF,\ SMB,\ HML]
+X_{FF3} = [Mkt-RF,\ SMB,\ HML]
 $$
 
 Since the regression model has access to more informative predictors,
 
 $$
-\hat y
-=
-X\beta
+\hat y = X\beta
 $$
 
 captures a larger portion of the variability in portfolio returns.
